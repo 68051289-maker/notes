@@ -1,0 +1,84 @@
+:root {
+  --bg: #f3f6f4;
+  --card: #ffffff;
+  --text: #17231f;
+  --muted: #56655f;
+  --line: #83928b;
+  --green: #1f5c4d;
+}
+
+* { box-sizing: border-box; }
+
+/* Keep hidden elements hidden even when a class sets display. */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: calc(1.5rem + env(safe-area-inset-top)) 1rem
+           calc(2rem + env(safe-area-inset-bottom));
+}
+
+h1 { margin: 0 0 1rem; font-size: 2rem; line-height: 1.2; }
+
+.offline {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  background: #fff0c9;
+  color: #533c00;
+  border-radius: 8px;
+}
+
+label { display: block; margin-bottom: 0.375rem; font-weight: 600; }
+
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 0.75rem;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--green);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background: #17483c; }
+
+textarea:focus-visible,
+button:focus-visible { outline: 3px solid #d08a00; outline-offset: 2px; }
+
+.error { color: #a3261b; }
+.empty { margin-top: 2rem; color: var(--muted); }
+
+ul { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+
+li {
+  margin-bottom: 0.75rem;
+  padding: 0.875rem 1rem;
+  background: var(--card);
+  border-radius: 8px;
+}
+
+li p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+li time { font-size: 0.875rem; color: var(--muted); }
